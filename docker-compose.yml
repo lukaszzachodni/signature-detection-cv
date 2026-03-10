@@ -1,0 +1,11 @@
+services:
+  signature-cv:
+    build: .
+    image: signature-cv
+    container_name: signature-cv-dev
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/app
+      - ../data:/data
+      - ./output:/app/output
